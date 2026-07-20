@@ -13,7 +13,7 @@ export default function Home() {
           <a href="#top" style={{ display: "flex", alignItems: "center" }}>
             <Image src="/images/logo.png" alt="Next Step Consulting" width={200} height={72} style={{ height: 72, width: "auto", margin: "-16px 0", objectFit: "contain" }} priority />
           </a>
-          <nav className="font-head" style={{ display: "flex", alignItems: "center", gap: 28, fontWeight: 600, fontSize: 14 }}>
+          <nav className="site-nav font-head">
             <a className="nav-link" href="#services">Services</a>
             <a className="nav-link" href="#why">Why us</a>
             <a className="nav-link" href="#packages">Packages</a>
@@ -57,7 +57,7 @@ export default function Home() {
           <p style={{ margin: "0 0 52px", fontSize: 17, lineHeight: 1.6, color: "#4a5c68", maxWidth: 640, textWrap: "pretty" }}>
             Most consultancies do one or the other. We do both — so your CRM, payroll, POS, and custom tools actually talk to each other.
           </p>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(340px,1fr))", gap: 28 }}>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(340px,100%),1fr))", gap: 28 }}>
             {servicePillars.map((pillar) => (
               <div key={pillar.title} style={{ background: "#fff", border: "1px solid rgba(18,34,46,0.08)", borderRadius: 10, padding: "36px 34px", boxShadow: "0 2px 10px rgba(14,50,71,0.05)" }}>
                 <h3 className="font-head" style={{ margin: "0 0 8px", fontWeight: 700, fontSize: 22, color: "#16455f" }}>{pillar.title}</h3>
@@ -85,7 +85,7 @@ export default function Home() {
           <p style={{ margin: "0 0 52px", fontSize: 17, lineHeight: 1.6, color: "#4a5c68", maxWidth: 640, textWrap: "pretty" }}>
             From full-suite deployments to custom widgets and marketplace extensions — this is what we deliver inside the Zoho ecosystem.
           </p>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(320px,1fr))", gap: 28 }}>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(320px,100%),1fr))", gap: 28 }}>
             {workItems.map((w) => (
               <div key={w.tag} style={{ background: "#fff", border: "1px solid rgba(18,34,46,0.1)", borderRadius: 10, overflow: "hidden", boxShadow: "0 2px 10px rgba(14,50,71,0.05)" }}>
                 <div style={{ height: 220, background: "#eef3f5", position: "relative" }}>
@@ -106,7 +106,7 @@ export default function Home() {
         <div style={wrap}>
           <p className="font-head" style={kicker}>Why Next Step</p>
           <h2 className="font-head" style={{ ...h2, margin: "0 0 52px", maxWidth: 700 }}>Built for small teams that can&apos;t afford five vendors.</h2>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(280px,1fr))", gap: 28 }}>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(280px,100%),1fr))", gap: 28 }}>
             {whyCards.map((card) => (
               <div key={card.title} style={{ borderTop: "3px solid #5db3ab", padding: "26px 4px 0" }}>
                 <h3 className="font-head" style={{ margin: "0 0 12px", fontWeight: 700, fontSize: 18, color: "#16455f" }}>{card.title}</h3>
@@ -118,7 +118,7 @@ export default function Home() {
       </section>
 
       <section style={{ background: "#0e3247", color: "#fff" }}>
-        <div style={{ maxWidth: 1140, margin: "0 auto", padding: "72px 24px", display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(300px,1fr))", gap: 48, alignItems: "center" }}>
+        <div style={{ maxWidth: 1140, margin: "0 auto", padding: "72px 24px", display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(300px,100%),1fr))", gap: 48, alignItems: "center" }}>
           <div>
             <p className="font-head" style={{ ...kicker, color: "#7cc5bd" }}>About us</p>
             <h2 className="font-head" style={{ margin: "0 0 18px", fontWeight: 800, fontSize: "clamp(26px,3vw,36px)", lineHeight: 1.2, letterSpacing: "-0.01em" }}>
@@ -135,7 +135,7 @@ export default function Home() {
       </section>
 
       <section id="founder">
-        <div style={{ ...wrap, display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(300px,1fr))", gap: 56, alignItems: "center" }}>
+        <div style={{ ...wrap, display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(300px,100%),1fr))", gap: 56, alignItems: "center" }}>
           <div style={{ display: "flex", justifyContent: "center" }}>
             <Image src="/images/daniel.jpeg" alt="Daniel Casas" width={360} height={360} style={{ width: "min(360px,100%)", height: "auto", aspectRatio: "1", objectFit: "cover", borderRadius: 10, boxShadow: "0 12px 40px rgba(14,50,71,0.18)" }} />
           </div>
@@ -161,7 +161,7 @@ export default function Home() {
           <p style={{ margin: "0 0 52px", fontSize: 17, lineHeight: 1.6, color: "#4a5c68", maxWidth: 620 }}>
             Every engagement starts with a free scoping call. No lock-in, no surprise invoices.
           </p>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(300px,1fr))", gap: 28, alignItems: "stretch" }}>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(300px,100%),1fr))", gap: 28, alignItems: "stretch" }}>
             {packages.map((pkg) => (
               <div key={pkg.name} style={{ display: "flex", flexDirection: "column", background: "#fff", border: "1px solid rgba(18,34,46,0.1)", borderRadius: 10, padding: "34px 32px", boxShadow: "0 2px 10px rgba(14,50,71,0.05)" }}>
                 {pkg.featured && (

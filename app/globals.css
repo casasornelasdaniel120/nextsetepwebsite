@@ -1,5 +1,11 @@
 html { scroll-behavior: smooth; }
+html, body { overflow-x: clip; }
 body { margin: 0; font-family: var(--font-body), sans-serif; color: #12222e; background: #fff; }
+.site-nav { display: flex; align-items: center; gap: 28px; font-weight: 600; font-size: 14px; }
+@media (max-width: 720px) {
+  .site-nav { gap: 14px; }
+  .site-nav .nav-link { display: none; }
+}
 a { color: #2e7d95; text-decoration: none; transition: color .15s, background .15s; }
 a:hover { color: #16455f; }
 .font-head { font-family: var(--font-head), sans-serif; }
