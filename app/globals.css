@@ -1,0 +1,15 @@
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: var(--font-body), sans-serif; color: #12222e; background: #fff; }
+a { color: #2e7d95; text-decoration: none; transition: color .15s, background .15s; }
+a:hover { color: #16455f; }
+.font-head { font-family: var(--font-head), sans-serif; }
+.btn-primary { background: #16455f; color: #fff; }
+.btn-primary:hover { background: #0e3247; color: #fff; }
+.btn-accent { background: #5db3ab; color: #0e3247; }
+.btn-accent:hover { background: #7cc5bd; color: #0e3247; }
+.btn-outline { border: 2px solid #16455f; color: #16455f; }
+.btn-outline:hover { background: #16455f; color: #fff; }
+.btn-white { background: #fff; color: #16455f; }
+.btn-white:hover { background: #dff0ee; color: #0e3247; }
+.nav-link { color: #12222e; }
+.nav-link:hover { color: #2e7d95; }
