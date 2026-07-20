@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://gonextstep.com/sitemap.xml",
+    sitemap: "https://gonext-step.com/sitemap.xml",
   };
 }
